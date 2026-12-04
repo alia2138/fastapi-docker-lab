@@ -4,7 +4,7 @@ environment: production
 image:
 registry: ghcr.io
 repository: alia2138/fastapi-docker-lab
-tag: sha-REPLACE_WITH_FULL_COMMIT_SHA
+tag: sha-40_CHAR_SHA
 
 container:
 port: 8000
